@@ -24,13 +24,11 @@ export default function ResizablePortfolioNavigation() {
   const navItems = [
     { name: 'home', link: '/' },
     { name: 'projects', link: '/projects' },
-    { name: 'blog', link: '/blog' },
   ];
 
   const mobileNavItems = [
     { name: 'Home', link: '/' },
     { name: 'projects', link: '/projects' },
-    { name: 'blog', link: '/blog' },
   ];
 
   return (

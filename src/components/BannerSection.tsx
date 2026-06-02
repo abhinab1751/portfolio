@@ -10,7 +10,7 @@ interface BannerSectionProps {
 
 export default function BannerSection({ 
   quote = "Code • Create • Innovate • Repeat",
-  bannerImage = "/banner.png"
+  bannerImage = "/newyork.jpg"
 }: BannerSectionProps) {
   return (
     <div className="w-full mb-2 relative">

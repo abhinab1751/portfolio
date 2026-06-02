@@ -216,7 +216,7 @@ export const NavbarLogo = () => {
         href="/"
         className="text-lg sm:text-xl font-(family-name:--font-instrument-serif) font-medium hover:opacity-80  transition-opacity duration-200"
       >
-        Soumen
+          Abhinaba
       </Link>
     </div>
   );

@@ -1,4 +1,5 @@
 "use client";
+import Image from "next/image";
 import {
   IconBrandGithub,
   IconBrandLinkedin,
@@ -20,29 +21,34 @@ interface ProfileHeaderProps {
 }
 
 export default function ProfileHeader({
-  name = "Soumen Mondal",
-  age,
-  title = "full-stack developer • engineer",
+  name = "Abhinaba Dey",
+  age = "21",
+  title = "AI developer • engineer",
   profileImage = "/pfp.jpg",
   socialLinks = {
-    twitter: "https://x.com/soumen_mondal",
-    github: "https://github.com/TheSoumenMondal",
-    linkedin: "https://www.linkedin.com/in/thesoumenmondal50/",
+    twitter: "https://x.com/abhinab1751",
+    github: "https://github.com/abhinab1751",
+    linkedin: "https://www.linkedin.com/in/abhinaba-d-b8bb89225/",
     resume:
-      "https://drive.google.com/file/d/1b9l47Lfu8GucoagbWVLpO3dWyvntWPiz/view?usp=drive_link",
+      "https://drive.google.com/file/d/1NNM3lveg7nUv0uZo4G_jalhoFWtcjetz/view?usp=sharing",
   },
 }: ProfileHeaderProps) {
   return (
     <div className="flex-col -mt-10">
       <div
-        className="w-24 h-24 sm:w-28 sm:h-28 mb-4 sm:ml-8 ml-4 relative z-10 rounded-full overflow-hidden bg-cover bg-center"
+        className="w-24 h-24 sm:w-28 sm:h-28 mb-4 sm:ml-8 ml-4 relative z-10 rounded-full overflow-hidden"
         role="img"
         aria-label={name}
-        style={{
-          backgroundImage: `url("${profileImage}")`,
-          backgroundSize: "118% 118%",
-        }}
-      />
+      >
+        <Image
+          src={profileImage}
+          alt={name}
+          fill
+          priority
+          quality={90}
+          style={{ objectFit: "cover", objectPosition: "55% 40%" }}
+        />
+      </div>
       <div className="text-left sm:flex sm:justify-between sm:items-center w-full sm:px-8 px-4 flex-col sm:flex-row">
         <div className="px-0">
           <h1 className="font-(family-name:--font-instrument-serif) text-2xl sm:text-4xl tracking-[0.01em] font-medium mb-0">

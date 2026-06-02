@@ -17,11 +17,11 @@ export default function Reachout({
   title = "Let's connect",
   subtitle = "Find me on these platforms",
   socialLinks = {
-    twitter: "https://x.com/soumendotcom",
-    github: "https://github.com/TheSoumenMondal",
-    linkedin: "https://www.linkedin.com/in/thesoumenmondal50/",
-    resume: "https://drive.google.com/file/d/1b9l47Lfu8GucoagbWVLpO3dWyvntWPiz/view?usp=drive_link",
-    mail: "mailto:thesoumenmondal50@gmail.com",
+    twitter: "https://x.com/abhinab1751",
+    github: "https://github.com/abhinab1751",
+    linkedin: "https://www.linkedin.com/in/abhinaba-d-b8bb89225/",
+    resume: "https://drive.google.com/file/d/1NNM3lveg7nUv0uZo4G_jalhoFWtcjetz/view?usp=sharing",
+    mail: "mailto:abhinab1751@gmail.com",
   },
 }: ReachoutProps) {
   return (
@@ -157,7 +157,7 @@ export default function Reachout({
           <div className="flex flex-col space-y-2 sm:space-y-3 lg:flex-row lg:justify-between lg:items-center lg:space-y-0 text-center sm:text-left">
             <div className="flex flex-col sm:flex-row sm:items-center sm:space-x-4 space-y-1 sm:space-y-0 order-2 sm:order-1">
               <div className="text-sm dark:text-white/40 text-black/40">
-                © {new Date().getFullYear()} Soumen Mondal.
+                © {new Date().getFullYear()} Abhinaba Dey.
               </div>
             </div>
           </div>

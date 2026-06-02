@@ -9,7 +9,7 @@ interface CallToActionProps {
 
 export default function CallToAction({
   linkText = "Reach Out to Me",
-  linkUrl = "mailto:thesoumenmondal50@gmail.com",
+  linkUrl = "mailto:abhinab1751@gmail.com",
   preText = "Interested in working together?",
 }: CallToActionProps) {
   return (

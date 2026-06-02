@@ -31,23 +31,23 @@ export default function NewHeroSection() {
         <div className="mx-auto sm:w-[calc(100%-120px)] w-full max-w-4xl sm:px-0">
           <Reveal delay={0.1}>
             <BannerSection
-              bannerImage="/banner.webp"
+              bannerImage="/newyork.jpg"
               quote="Code • Create • Innovate • Repeat"
             />
           </Reveal>
 
           <Reveal delay={0.2}>
             <ProfileHeader
-              name="Soumen Mondal"
-              age={String(age)}
-              title="Full-Stack Developer • Engineer"
-              profileImage="/profile_image.jpeg"
+              name="Abhinaba Dey"
+              age="21"
+              title="AI developer • engineer"
+              profileImage="/portphoto.jpg"
               socialLinks={{
-                twitter: "https://x.com/soumendotcom",
-                github: "https://github.com/TheSoumenMondal",
-                linkedin: "https://www.linkedin.com/in/thesoumenmondal50/",
+                twitter: "https://x.com/abhinab1751",
+                github: "https://github.com/abhinab1751",
+                linkedin: "https://www.linkedin.com/in/abhinaba-d-b8bb89225/",
                 resume:
-                  "https://drive.google.com/file/d/1b9l47Lfu8GucoagbWVLpO3dWyvntWPiz/view?usp=drive_link",
+                  "https://drive.google.com/file/d/1NNM3lveg7nUv0uZo4G_jalhoFWtcjetz/view?usp=sharing",
               }}
             />
           </Reveal>
@@ -72,12 +72,14 @@ export default function NewHeroSection() {
                 <ContentSection className="pb-6 sm:pb-8 pt-4 sm:pt-6 px-2 sm:px-0">
                   <ContentParagraph className="mb-2 text-base sm:text-lg font-(family-name:--font-ubuntu)">
                     <span className="font-medium dark:text-white text-black">
-                      I&apos;m a passionate developer
+                      Motivated AI/ML engineering student specializing in
+                      quantitative finance and machine learning, with hands-on
+                      experience building end-to-end ML systems, algorithmic
+                      trading models, and deployed AI applications.
                     </span>{" "}
-                    who loves building innovative solutions. From crafting
-                    beautiful user interfaces to architecting robust backend
-                    systems, I thrive on turning ideas into reality. My focus is
-                    on creating products that make a difference.
+                    Seeking opportunities to apply data-driven and quantitative
+                    techniques in financial technology, algorithmic trading, or
+                    AI research roles.
                   </ContentParagraph>
                 </ContentSection>
               </Reveal>
@@ -105,27 +107,11 @@ export default function NewHeroSection() {
                   </h2>
                   <div className="px-4 space-y-3 sm:space-y-4 dark:text-white/70 text-black/70 pb-4 sm:pb-6 font-(family-name:--font-merriweather)">
                     <ContentParagraph className="text-sm sm:text-base">
-                      <span className="font-medium dark:text-white text-black">
-                        Building end-to-end solutions
-                      </span>{" "}
-                      with modern technologies. From React and Next.js on the
-                      frontend to Node.js and databases on the backend, I create
-                      complete applications that users love.
-                    </ContentParagraph>
-                    <ContentParagraph className="text-sm sm:text-base">
-                      <span className="font-medium dark:text-white text-black">
-                        Passionate about clean code
-                      </span>{" "}
-                      and best practices. I believe in writing maintainable,
-                      scalable code that stands the test of time.
-                    </ContentParagraph>
-                    <ContentParagraph className="text-sm sm:text-base">
-                      I enjoy{" "}
-                      <span className="font-semibold text-black dark:text-white">
-                        algorithmic challenges and systems design
-                      </span>{" "}
-                      that require deep thinking, clear trade-offs, and
-                      measurable results.
+                      I like building and understanding intelligent systems —
+                      especially AI agents, scalable architectures, and
+                      data-heavy applications. Most of my time goes into coding,
+                      solving technical problems, and learning how AI and
+                      finance systems can be designed at scale.
                     </ContentParagraph>
                   </div>
                 </div>

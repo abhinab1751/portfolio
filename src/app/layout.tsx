@@ -32,18 +32,18 @@ const merriweather = Merriweather({
 })
 
 export const metadata: Metadata = {
-  title: 'Soumen Mondal',
+  title: 'Abhinaba Dey',
   description: 'Full-stack developer and software engineer. Building innovative solutions with modern technologies.',
   openGraph: {
-    url: 'https://soumenmondal.vercel.app/',
-    siteName: 'Soumen Mondal Portfolio',
+    url: 'https://abhinabamondal.vercel.app/',
+    siteName: 'Abhinaba Dey Portfolio',
     locale: 'en_US',
     type: 'website',
     images: [{
       url: '/open-graph.png',
       width: 1200,
       height: 630,
-      alt: 'Soumen Mondal - Portfolio'
+      alt: 'Abhinaba Dey - Portfolio'
     }],
   },
 };

@@ -38,7 +38,7 @@ const ProjectsPage = () => {
               <CallToAction
                 preText="Want to explore all my repositories?"
                 linkText="Visit My GitHub"
-                linkUrl="https://github.com/TheSoumenMondal"
+                linkUrl="https://github.com/abhinab1751"
               />
             </div>
           </div>
