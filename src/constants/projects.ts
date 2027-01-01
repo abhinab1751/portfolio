@@ -2,6 +2,7 @@ import { ProjectCardProps } from "@/components/ProjectCard";
 
 export const projects: ProjectCardProps[] = [
   {
+    projectDemoImage: "/projects/bloodvector.jpg",
     projectTitle: "BloodVector",
     projectDescription:
       "A local vector database that lets AI agents remember past conversations across sessions. I built the storage engine and search index in Blood and exposed them through a Python API.",
@@ -16,6 +17,7 @@ export const projects: ProjectCardProps[] = [
     repoLink: "https://github.com/abhinab1751/BloodVector",
   },
   {
+    projectDemoImage: "/projects/mediflow.jpg",
     projectTitle: "MediFlow AI",
     projectDescription:
       "A hospital workflow demo where AI agents draft discharge letters and reports from simulated patient records. The system checks each draft against the record and flags it for doctor review.",
