@@ -2,6 +2,31 @@ import { ProjectCardProps } from "@/components/ProjectCard";
 
 export const projects: ProjectCardProps[] = [
   {
+    projectTitle: "BloodVector",
+    projectDescription:
+      "A local vector database that lets AI agents remember past conversations across sessions. I built the storage engine and search index in Blood and exposed them through a Python API.",
+    projectTags: [
+      { name: "Blood", icon: "IconCode" },
+      { name: "Python", icon: "IconBrandPython" },
+      { name: "Vector Search", icon: "IconDatabase" },
+      { name: "HNSW", icon: "IconNetwork" },
+    ],
+    repoLink: "https://github.com/abhinab1751/BloodVector",
+  },
+  {
+    projectTitle: "MediFlow AI",
+    projectDescription:
+      "A hospital workflow demo where AI agents draft discharge letters and reports from simulated patient records. The system checks each draft against the record and flags it for doctor review.",
+    projectTags: [
+      { name: "Python", icon: "IconBrandPython" },
+      { name: "FastAPI", icon: "IconCode" },
+      { name: "LangGraph", icon: "IconWorkflow" },
+      { name: "PostgreSQL", icon: "IconDatabase" },
+      { name: "React", icon: "IconBrandReact" },
+    ],
+    repoLink: "https://github.com/abhinab1751/mediflow-ai",
+  },
+  {
     projectDemoImage: "/projects/landing.jpg",
     projectTitle: "Quant AI System",
     projectDescription:
