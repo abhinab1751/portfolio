@@ -11,6 +11,8 @@ export const projects: ProjectCardProps[] = [
       { name: "Vector Search", icon: "IconDatabase" },
       { name: "HNSW", icon: "IconNetwork" },
     ],
+    liveLink: "https://pypi.org/project/bloodvector/",
+    liveLinkLabel: "View on PyPI",
     repoLink: "https://github.com/abhinab1751/BloodVector",
   },
   {

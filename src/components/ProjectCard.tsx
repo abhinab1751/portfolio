@@ -15,6 +15,7 @@ export type ProjectCardProps = {
   projectDescription: string;
   projectTags: ProjectTag[];
   liveLink?: string;
+  liveLinkLabel?: string;
   repoLink?: string;
 };
 
@@ -24,6 +25,7 @@ const ProjectCard = ({
   projectDescription,
   projectTags,
   liveLink,
+  liveLinkLabel = "Live Demo",
   repoLink,
 }: ProjectCardProps) => {
   const getIcon = (iconName: string) => {
@@ -65,11 +67,11 @@ const ProjectCard = ({
           ))}
         </div>
 
-        <div className="flex gap-3">
+        <div className="flex flex-wrap gap-3">
           {liveLink && (
             <Button size={"sm"} asChild className="text-xs">
               <Link href={liveLink} target="_blank" rel="noopener noreferrer">
-                Live Demo
+                {liveLinkLabel}
                 <TablerIcons.IconArrowBigDownLinesFilled className="rotate-270" />
               </Link>
             </Button>
