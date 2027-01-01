@@ -17,7 +17,7 @@ export const projects: ProjectCardProps[] = [
     repoLink: "https://github.com/abhinab1751/BloodVector",
   },
   {
-    projectDemoImage: "/projects/mediflow.jpg",
+    projectDemoImage: "/projects/mediflow-booking.jpg",
     projectTitle: "MediFlow AI",
     projectDescription:
       "A hospital workflow demo where AI agents draft discharge letters and reports from simulated patient records. The system checks each draft against the record and flags it for doctor review.",
